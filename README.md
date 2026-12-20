@@ -245,6 +245,7 @@ An AI agent goes beyond chat — it can:
 - [Zep](https://github.com/getzep/zep) — Long-term memory for AI assistants with facts extraction, entity graphs, and temporal awareness. ![GitHub Repo stars](https://img.shields.io/github/stars/getzep/zep)
 - [BrainCTL](https://github.com/brainctl/brainctl) — Single SQLite file memory system with FTS5 search, knowledge graph, and write gate for redundancy rejection.
 - [Motorhead](https://github.com/getmetal/motorhead) — Memory and context management server for LLMs. Redis-backed, handles long conversations.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [ChromaDB](https://github.com/chroma-core/chroma) — AI-native open-source embedding database. The most popular vector store for agent RAG. ![GitHub Repo stars](https://img.shields.io/github/stars/chroma-core/chroma)
 
 ## Agent Security
