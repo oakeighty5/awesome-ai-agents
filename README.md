@@ -218,6 +218,7 @@ An AI agent goes beyond chat — it can:
 *AI agents for video creation, editing, and content generation.*
 
 - [HeyGen](https://heygen.com/) — AI video generation platform. Create talking avatar videos from text. Enterprise video agents.
+- [Sofia](https://www.sofia-post.com/en) — Adapts a business photo into social posts that the owner can review and schedule from WhatsApp.
 - [Synthesia](https://www.synthesia.io/) — AI video platform with 230+ digital avatars. Text-to-video at scale.
 - [Runway](https://runwayml.com/) — AI creative tools for video generation, editing, and visual effects.
 - [Descript](https://descript.com/) — AI-powered video and podcast editing. Edit video by editing text transcripts.
