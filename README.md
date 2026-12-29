@@ -265,6 +265,7 @@ An AI agent goes beyond chat — it can:
 
 - [LangSmith](https://github.com/langchain-ai/langsmith-sdk) — Platform for debugging, testing, evaluating, and monitoring LLM applications and agents.
 - [Langfuse](https://github.com/langfuse/langfuse) — Open-source LLM engineering platform with tracing, evaluations, and metrics. ![GitHub Repo stars](https://img.shields.io/github/stars/langfuse/langfuse)
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) — Collect observed mission steps and receipts in an n8n manifest and compare successive runs.
 - [Phoenix](https://github.com/Arize-AI/phoenix) — Open-source observability for LLM applications with tracing and evaluation. ![GitHub Repo stars](https://img.shields.io/github/stars/Arize-AI/phoenix)
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) — Open-source observability for LLMs built on OpenTelemetry. Vendor-neutral tracing.
 - [AgentOps](https://github.com/AgentOps-AI/agentops) — Toolkit for agent monitoring, testing, and replay with session-level observability.
